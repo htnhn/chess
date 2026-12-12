@@ -1,5 +1,5 @@
 // Offline cache for the locked shell. Network first, cache fallback.
-const VERSION = 'chess-0ea7ed27';
+const VERSION = 'chess-866ef828';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

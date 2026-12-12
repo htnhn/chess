@@ -1,6 +1,6 @@
 {
-  "name": "Chess Coach",
-  "short_name": "Chess Coach",
+  "name": "Play Chess",
+  "short_name": "Play Chess",
   "description": "Play chess against the computer with a coach that trains your thinking.",
   "start_url": "./",
   "scope": "./",
